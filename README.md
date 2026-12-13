@@ -1,5 +1,7 @@
 # Learn C: build a tiny heap
 
+[![CI](https://github.com/sumoward/learn-c/actions/workflows/ci.yml/badge.svg)](https://github.com/sumoward/learn-c/actions/workflows/ci.yml) [![C](https://img.shields.io/badge/C-Makefile-555555.svg)](Makefile) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Day 2 of the language-a-day series. Take one region of memory, hand out
 pieces of it, and watch the holes appear when you give pieces back. This
 C11 project builds a small allocator and a terminal demo that shows where
