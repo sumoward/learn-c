@@ -102,3 +102,14 @@ GCC and Clang on Linux and Clang on macOS. Separate Linux jobs run the
 sanitizers and Valgrind. These tools see the backing allocation, not the
 individual arena blocks, so they complement rather than replace the
 allocator's tests.
+
+## Documentation
+
+- [Project wiki](https://github.com/sumoward/learn-c/wiki)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
